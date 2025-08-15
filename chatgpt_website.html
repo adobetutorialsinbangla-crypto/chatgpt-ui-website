@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>UI/UX Design Studio</title>
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50 text-gray-800">
+<!-- Navbar -->
+<header class="bg-white shadow-md sticky top-0 z-50">
+<nav class="container mx-auto flex justify-between items-center py-4 px-6">
+<div class="text-2xl font-bold text-blue-600">DesignStudio</div>
+<ul class="flex space-x-8 text-lg">
+<li><a href="#home" class="text-blue-600 font-semibold">Home</a></li>
+<li><a href="#about" class="text-blue-600 font-semibold">About</a></li>
+<li><a href="#services" class="text-blue-600 font-semibold">Services</a></li>
+<li><a href="#portfolio" class="text-blue-600 font-semibold">Portfolio</a></li>
+<li><a href="#team" class="text-blue-600 font-semibold">Team</a></li>
+<li><a href="#contact" class="text-blue-600 font-semibold">Contact</a></li>
+</ul>
+</nav>
+</header>
+<!-- Hero Section -->
+<section id="home" class="h-screen flex flex-col justify-center items-center text-center bg-gradient-to-r from-blue-500 to-purple-600 text-white">
+<h1 class="text-5xl font-bold mb-4">We Create Stunning UI/UX Designs</h1>
+<p class="max-w-2xl mb-6 text-lg">Crafting intuitive, beautiful, and user-focused designs that bring your brand to life.</p>
+<a href="#services" class="bg-white text-blue-600 px-6 py-3 rounded-full font-semibold shadow-lg">Get Started</a>
+</section>
+<!-- About Section -->
+<section id="about" class="py-16 container mx-auto px-6">
+<h2 class="text-4xl font-bold text-center mb-12">About Us</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+<div>
+<p class="text-lg mb-4">We are a team of passionate designers and developers dedicated to creating exceptional digital experiences.</p>
+<p class="text-lg">With years of experience in UI/UX design, we understand what it takes to create designs that not only look great but also perform exceptionally.</p>
+</div>
+<div class="w-full h-64 bg-gray-300 rounded-lg"></div>
+</div>
+</section>
+<!-- Services Section -->
+<section id="services" class="py-16 bg-gray-100">
+<div class="container mx-auto px-6">
+<h2 class="text-4xl font-bold text-center mb-12">Our Services</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-white p-6 rounded-xl shadow-md text-center">
+<h3 class="text-2xl font-semibold mb-4">UI/UX Design</h3>
+<p>Beautiful and user-friendly designs tailored to your business needs.</p>
+</div>
+<div class="bg-white p-6 rounded-xl shadow-md text-center">
+<h3 class="text-2xl font-semibold mb-4">Branding</h3>
+<p>Create a strong brand identity that resonates with your audience.</p>
+</div>
+<div class="bg-white p-6 rounded-xl shadow-md text-center">
+<h3 class="text-2xl font-semibold mb-4">Web Development</h3>
+<p>Responsive and high-performing websites built with the latest technologies.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Portfolio Section -->
+<section id="portfolio" class="py-16 container mx-auto px-6">
+<h2 class="text-4xl font-bold text-center mb-12">Our Portfolio</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-gray-300 h-64 rounded-lg"></div>
+<div class="bg-gray-300 h-64 rounded-lg"></div>
+<div class="bg-gray-300 h-64 rounded-lg"></div>
+</div>
+</section>
+<!-- Team Section -->
+<section id="team" class="py-16 bg-gray-100">
+<div class="container mx-auto px-6">
+<h2 class="text-4xl font-bold text-center mb-12">Meet Our Team</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="text-center">
+<div class="w-32 h-32 mx-auto rounded-full bg-gray-300 mb-4"></div>
+<h3 class="text-xl font-semibold">John Doe</h3>
+<p class="text-gray-500">Lead Designer</p>
+</div>
+<div class="text-center">
+<div class="w-32 h-32 mx-auto rounded-full bg-gray-300 mb-4"></div>
+<h3 class="text-xl font-semibold">Jane Smith</h3>
+<p class="text-gray-500">UX Researcher</p>
+</div>
+<div class="text-center">
+<div class="w-32 h-32 mx-auto rounded-full bg-gray-300 mb-4"></div>
+<h3 class="text-xl font-semibold">Sara Lee</h3>
+<p class="text-gray-500">Developer</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section id="contact" class="py-16 container mx-auto px-6">
+<h2 class="text-4xl font-bold text-center mb-8">Contact Us</h2>
+<form class="max-w-2xl mx-auto bg-white p-8 rounded-xl shadow-md">
+<input type="text" placeholder="Your Name" class="w-full mb-4 p-3 border rounded-lg" />
+<input type="email" placeholder="Your Email" class="w-full mb-4 p-3 border rounded-lg" />
+<textarea placeholder="Your Message" rows="5" class="w-full mb-4 p-3 border rounded-lg"></textarea>
+<button class="bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold">Send Message</button>
+</form>
+</section>
+</body>
+</html>
